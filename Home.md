@@ -1,3 +1,4 @@
+# The Expression Atlas curation guide
 
 ## Curation Guide
 * [General curation standards](https://github.com/anjaf/expression-atlas-curation-guide/wiki/General-curation-standards)
