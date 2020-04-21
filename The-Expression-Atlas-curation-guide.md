@@ -1,5 +1,3 @@
-# The Expression Atlas curation guide
-
 
 ## Curation Guide
 * General curation standards
