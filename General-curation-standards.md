@@ -1,6 +1,7 @@
 # Plant experiments
 
-Required metadata: The minimum information required to describe the properties of the source material used in a plant genomics experiment is the following:
+### Required plant metadata
+The minimum information required to describe the properties of the source material used in a plant genomics experiment is the following:
 | Property | Ontology |  Notes
 |----------|-------|----------|
 | organism | NCBITaxon term that should be also in EFO | |
@@ -24,16 +25,19 @@ Characteristics [organism part] -> 4-day old seedling should be curated as:
     Characteristics [developmental stage] -> seedling
     Characteristics [organism part] -> whole organism
 
-Organism part. Check if the term used is in EFO. For example, 'root tip tissue' should be 'root tip' and 'embryo' should be plant embryo
+**Organism part**: Check if the term used is in EFO. For example, 'root tip tissue' should be 'root tip' and 'embryo' should be 'plant embryo'.
 
 
-Optional metadata: According to the study design, the following information is required in order to describe the plant sample:
+### Optional plant metadata
+According to the study design, the following information is required in order to describe the plant sample:
 
-    genotype
-    phenotype
-    compound > CHEBI term that should be also in EFO
-    infect > NCBITaxon term that should be also in EFO
-    growth condition
+| Property | Ontology | 
+|----------|----------|
+   | genotype ||
+   | phenotype|
+   | compound| CHEBI term that should be also in EFO|
+   | infect | NCBITaxon term that should be also in EFO|
+   | growth condition||
 
 Genotype design (EFO_ 0001748) is a study design type that compares genotype, haplotype, or other individual genetic characteristics. The sample attribute is genotype (EFO_0000513). In plant biology, there are two main types of plant material in a genotype design experiment:
 
@@ -63,13 +67,14 @@ Stimulus or stress design (EFO_0001762), where the response of an organism(s) to
 
 Cell line experiments are the ones involving immortalized cell lines and naturally immortal cell lines (e.g. stem cell lines). This category does not include primary cell lines and plant cell lines. 
 
-Required metadata:
-
-    organism > NCBITaxon term that should be also in EFO
-    cell line > should be in EFO. The cell line term that you use to annotate your samples must be exactly the term used in EFO
-    disease > EFO
-    organism part > UBERON term that should be also in EFO
-    cell type > CL term that should be also in EFO
+### Required cell line metadata:
+| Property | Ontology | 
+|----------|----------|
+|organism | NCBITaxon term that should be also in EFO |
+|cell line | should be in EFO. The cell line term that you use to annotate your samples must be exactly the term used in EFO |
+|disease | EFO
+|organism part | UBERON term that should be also in EFO |
+|cell type | CL term that should be also in EFO |
 
 Comments:
 
