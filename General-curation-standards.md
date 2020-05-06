@@ -1,21 +1,21 @@
 # Plant experiments
 
 Required metadata: The minimum information required to describe the properties of the source material used in a plant genomics experiment is the following:
-| Property | Notes | Ontology |
+| Property | Ontology |  Notes
 |----------|-------|----------|
-| organism | | NCBITaxon term that should be also in EFO |
-| ecotype or cultivar | | EFO |
-| age | number + unit[time unit] | EFO |
-| developmental stage | | EFO|
-| organism part | | PO term that should be also in EFO |
+| organism | NCBITaxon term that should be also in EFO | |
+| ecotype or cultivar | EFO | |
+| age |  EFO | number + unit[time unit] |
+| developmental stage | EFO| |
+| organism part | PO term that should be also in EFO | |
 
-Ecotype: Columbia (Col-0) is the most popular ecotype of Arabidopsis thaliana and has been widely used for various studies in the molecular and genetic fields (Meyerowitz 1989). Other frequently used ecotypes are Landsberg erecta (Ler) and Wassilewskija (Ws-0). Sometimes it is not easy to know if something like cop-1 is a genotype (cop1 mutant?) or an ecotype. You can check the ecotype in this web page: https://www.arabidopsis.org. For example, Col-0 as 'genetic background' should be curated as Characteristics [ecotype] -> Col-0
+**Ecotype**: Columbia (Col-0) is the most popular ecotype of Arabidopsis thaliana and has been widely used for various studies in the molecular and genetic fields (Meyerowitz 1989). Other frequently used ecotypes are Landsberg erecta (Ler) and Wassilewskija (Ws-0). Sometimes it is not easy to know if something like cop-1 is a genotype (cop1 mutant?) or an ecotype. You can check the ecotype in this web page: https://www.arabidopsis.org. For example, Col-0 as 'genetic background' should be curated as Characteristics [ecotype] -> Col-0
 
-For cultivated plants (mainly food crop or cash crop like cut flowers), use cultivar as their variation is due to selective cultivation (breeding) by humans. For Arabidopsis, use ecotype.
+For cultivated plants (mainly food crop or cash crop like cut flowers), use **cultivar** as their variation is due to selective cultivation (breeding) by humans. For Arabidopsis, use ecotype.
 
-Age (EFO_0000246): is a temporal measurement of the time period elapsed since an identifiable point in the life cycle of an organism. If a developmental stage is specified, the identifiable point would be the beginning of that stage. Otherwise the identifiable point must be specified such as planting (e.g. 3 days post planting). In plant biology there are different ways of describing the 'moment' the sample is taken: DAP (day after pollination) and DPA (day post anthesis). It could be consider as ‘sampling time point’ 
+**Age** (EFO_0000246): is a temporal measurement of the time period elapsed since an identifiable point in the life cycle of an organism. If a developmental stage is specified, the identifiable point would be the beginning of that stage. Otherwise the identifiable point must be specified such as planting (e.g. 3 days post planting). In plant biology there are different ways of describing the 'moment' the sample is taken: DAP (day after pollination) and DPA (day post anthesis). It could be consider as ‘sampling time point’ 
 
-Developmental stage (EFO_0000399): For a complete review of ‘developmental stage’ in Arabidopsis see  Growth Stage–Based Phenotypic Analysis of Arabidopsis: A Model for High Throughput Functional Genomics in Plants
+**Developmental stage** (EFO_0000399): For a complete review of ‘developmental stage’ in Arabidopsis see  Growth Stage–Based Phenotypic Analysis of Arabidopsis: A Model for High Throughput Functional Genomics in Plants
 A common term in plant biology is seedling that is a developmental stage, see seedling developmental stage
 
 Characteristics [organism part] -> 4-day old seedling should be curated as: 
