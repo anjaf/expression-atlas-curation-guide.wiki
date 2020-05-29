@@ -30,7 +30,17 @@ The ENA sample accession of the sample.
 ### Comment[ENA_EXPERIMENT]
 The ENA experiment accession of the library (extract node).
 
+### Comment[EGA_EXPERIMENT]
+The EGA experiment accession for access-controlled data.
+
 ### Comment[ENA_RUN]
 The ENA run accession of the assay replicate (assay node).
 
+### Comment[EGA_RUN]
+The EGA run accession for access-controlled data. 
 
+### Comment[EGA_DATASET] 
+The EGA dataset accession for access-controlled data.
+
+### Comment[study]
+For EGA data or if there is a mix of ENA studies, we'll include the ENA study accession (ERP) per sample in the SDRF.
