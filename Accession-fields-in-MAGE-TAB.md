@@ -17,3 +17,20 @@ Accessions for the _same_ experiment in another archive. For sequencing experime
 
 ### Comment[RelatedExperiment]
 Accessions of studies that are similar to the experiment or use the same samples for a different type of analysis, e.g. in a multi-omics study. Thus accessions in this field can be other ArrayExpress, Expression Atlas accessions or point to different archives, such as PRIDE, MetaboLights or ENA. 
+
+
+## Accession Fields in the SDRF
+
+### Comment[BioSD_SAMPLE]
+The BioSamples database accession of the sample.
+
+### Comment[ENA_SAMPLE]
+The ENA sample accession of the sample.
+
+### Comment[ENA_EXPERIMENT]
+The ENA experiment accession of the library (extract node).
+
+### Comment[ENA_RUN]
+The ENA run accession of the assay replicate (assay node).
+
+
